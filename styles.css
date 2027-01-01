@@ -13,6 +13,9 @@
     margin: 0;
     padding: 0;
     -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none; /* No long-press callout on iOS */
+    -webkit-user-select: none; /* No text selection, so no long-press "Copy" menu */
+    user-select: none;
 }
 
 body {

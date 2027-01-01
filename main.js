@@ -110,6 +110,8 @@ function onWindowResize() {
 function init() {
     window.addEventListener('resize', onWindowResize);
     document.getElementById('click-shield').addEventListener('pointerdown', onWindowClick);
+    document.getElementById('click-shield').addEventListener('contextmenu', (event) => event.preventDefault()); // No long-press / right-click menu
+    document.getElementById('click-shield').addEventListener('touchstart', (event) => event.preventDefault(), { passive: false }); // No long-press text selection / "Copy" menu (pointerdown still fires)
     onWindowResize();
 
     startApp();
