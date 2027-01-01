@@ -1,0 +1,51 @@
+
+.roboto-400-normal {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+/* Prevent the blue tap highlight on Android (and iOS) */
+* {
+    box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    background-color: black;
+}
+
+/* Prevent long-press / double-tap selection highlight */
+#fireworks-container {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+/* Invisible full-screen layer in front of the fireworks that catches clicks/taps */
+#click-shield {
+    position: fixed;
+    inset: 0;
+    cursor: pointer;
+    touch-action: none; /* Stop scroll and zoom gestures from interfering with taps */
+}
+
+.particles-parent {
+    position: absolute;
+    color: white;
+    background-color: white;
+    transform: translate(-50%, -50%);
+}
+
+.particles-child {
+    position: absolute;
+    color: white;
+    background-color: white;
+    transform: translate(-50%, -50%);
+}
